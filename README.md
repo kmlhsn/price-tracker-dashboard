@@ -88,7 +88,7 @@ project3_price_tracker/
 - **Market researchers** — analyse pricing trends over time
 
 ## 👤 Author
-**Your Name** — Python & AI Developer
-- GitHub: github.com/yourname
-- LinkedIn: linkedin.com/in/yourname
-- Upwork: upwork.com/yourprofile
+**Kamal Hasan** — Python & AI Developer
+- GitHub: github.com/kmlhsn
+- LinkedIn: linkedin.com/in/kmlhsn
+
